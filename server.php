@@ -130,7 +130,7 @@ switch ($method) {
                     'partial_score' => $result['partial_score'],
                     'grade'         => $result['grade'],
                     'categories'    => $result['categories'],
-                    'note'          => 'Score covers Discoverability, Bot Access, and Content only. Capability Exposure and Safety & Trust require Agent Builder installed on the target site.',
+                    'note'          => 'Score covers Discoverability, Bot Access, and Content only. Capability Exposure and Safety & Trust require AgentStructor installed on the target site.',
                 ]),
             ]],
         ]);
