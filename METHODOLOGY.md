@@ -6,9 +6,9 @@ A score you can't audit isn't a score, it's a claim. This is the single source o
 
 | Check | Category | Verifies | Weight | Requires |
 |---|---|---|---|---|
-| `mcp_server_reachable` | Capability exposure | Does the site expose an MCP server that responds to a real request? | High | Agent Builder (or equivalent) |
-| `webmcp_tools_registered` | Capability exposure | How many tools does the site successfully register for browser agents, confirmed live? | High | Agent Builder (or equivalent) |
-| `approval_gate_configured` | Safety & trust | Does every exposed tool have a declared risk tier, with a real human-approval gate reachable? | High | Agent Builder (or equivalent) |
+| `mcp_server_reachable` | Capability exposure | Does the site expose an MCP server that responds to a real request? | High | AgentStructor (or equivalent) |
+| `webmcp_tools_registered` | Capability exposure | How many tools does the site successfully register for browser agents, confirmed live? | High | AgentStructor (or equivalent) |
+| `approval_gate_configured` | Safety & trust | Does every exposed tool have a declared risk tier, with a real human-approval gate reachable? | High | AgentStructor (or equivalent) |
 | `llms_txt_present` | Discoverability | Does `/llms.txt` exist and is it well-formed? | Medium | Nothing — checked directly |
 | `robots_ai_directives` | Bot access control | Does `robots.txt` explicitly address AI crawlers (GPTBot, ClaudeBot, PerplexityBot, Google-Extended)? Silence scores lower than an explicit allow. | Medium | Nothing — checked directly |
 | `schema_org_present` | Content | Is Organization/WebSite (and Product, where relevant) JSON-LD present? | Medium | Nothing — checked directly |
@@ -16,7 +16,7 @@ A score you can't audit isn't a score, it's a claim. This is the single source o
 
 ## Why two tiers of checks?
 
-Discoverability, Bot Access, and Content are externally observable — anyone can check them for any site, which is exactly what `check_wordpress_agent_readiness` (this repo) and the free scan on [sitepassport.org](https://sitepassport.org) do. Capability Exposure and Safety & Trust can't be faked from outside: they require the site itself to actually expose tools and gate them behind approval, which today means running Agent Builder. That's not a marketing claim, it's a structural fact about what's checkable from the outside.
+Discoverability, Bot Access, and Content are externally observable — anyone can check them for any site, which is exactly what `check_wordpress_agent_readiness` (this repo) and the free scan on [sitepassport.org](https://sitepassport.org) do. Capability Exposure and Safety & Trust can't be faked from outside: they require the site itself to actually expose tools and gate them behind approval, which today means running AgentStructor. That's not a marketing claim, it's a structural fact about what's checkable from the outside.
 
 ## Rankings are earned, never bought
 

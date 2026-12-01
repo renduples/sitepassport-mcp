@@ -85,7 +85,7 @@ It speaks stdio, newline-delimited JSON-RPC, and answers `initialize` / `tools/l
 }
 ```
 
-Two of the seven categories in the full methodology — Capability Exposure and Safety & Trust — require the target site to actually expose agent tools behind an approval gate (today, that means running [Agent Builder](https://agentic-plugin.com) or an equivalent). Those two can't be checked externally, so `check_wordpress_agent_readiness` covers the five that can: Discoverability, Bot Access, and Content.
+Two of the seven categories in the full methodology — Capability Exposure and Safety & Trust — require the target site to actually expose agent tools behind an approval gate (today, that means running [AgentStructor](https://agentic-plugin.com) or an equivalent). Those two can't be checked externally, so `check_wordpress_agent_readiness` covers the five that can: Discoverability, Bot Access, and Content.
 
 ## Try it
 
