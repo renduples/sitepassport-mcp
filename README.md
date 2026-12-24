@@ -1,5 +1,7 @@
 # Site Passport — MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-renduples-sitepassport-mcp-e30ca83e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-renduples-sitepassport-mcp-e30ca83e)
+
 The protocol layer behind [sitepassport.org](https://sitepassport.org)'s live, callable MCP server — an independent, live-verified index of AI-agent readiness for WordPress and other sites.
 
 **Live endpoint:** `https://sitepassport.org/.well-known/mcp.json`
